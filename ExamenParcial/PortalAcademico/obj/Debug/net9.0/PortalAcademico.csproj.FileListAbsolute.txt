@@ -290,3 +290,4 @@ C:\Users\Junior\ExamenParcial\PortalAcademico\obj\Debug\net9.0\PortalAcademico.p
 C:\Users\Junior\ExamenParcial\PortalAcademico\obj\Debug\net9.0\PortalAcademico.genruntimeconfig.cache
 C:\Users\Junior\ExamenParcial\PortalAcademico\obj\Debug\net9.0\ref\PortalAcademico.dll
 C:\Users\Junior\ExamenParcial\PortalAcademico\bin\Debug\net9.0\app.db
+C:\Users\Junior\ExamenParcial\PortalAcademico\obj\Debug\net9.0\PortalAcademico.sourcelink.json
